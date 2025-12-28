@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.products-section {
+  padding: 60px 20px;
+  background-color: #f4f5f7; /* PPT-like light grey */
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* TOP STRIP */
+.products-strip {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.product-item {
+  text-align: center;
+  color: #222;
+  cursor: pointer;
+}
+
+.product-item img {
+  width: 42px;
+  margin-bottom: 10px;
+}
+
+.product-item span {
+  font-size: 14px;
+}
+
+
+/* ORANGE BUTTON FOR ACTIVE PRODUCT (PPT STYLE) */
+.product-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: #ff6a00;
+  color: #fff;
+
+  border: none;
+  padding: 10px 16px;
+  border-radius: 25px;
+
+  cursor: pointer;
+}
+
+/* icon inside button */
+.product-btn img {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1); /* makes icon white */
+}
+
+/* text inside button */
+.product-btn span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* ACTIVE PRODUCT (ORANGE like PPT) */
+.product-item.active span {
+  color: black;
+  font-weight: 600;
+}
+
+/* CONTENT AREA */
+
+.product-content-box {
+  background: #ffffff;                 /* cleaner contrast */
+  padding: 45px;
+  border-radius: 14px;
+
+  /* STRONG, PPT-LIKE SHADOW */
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.12),
+    0 4px 10px rgba(0, 0, 0, 0.08);
+
+  border: 1px solid #eee;              /* sharp edge like PPT */
+
+  margin-top: 20px;
+}
+
+
+
+.product-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.product-text {
+  width: 50%;
+}
+
+.product-text h3 {
+  color: #ff6a00;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.product-text p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.product-text button {
+  background: #ff6a00;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.product-image {
+  width: 50%;
+}
+
+.product-image img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+
+
+

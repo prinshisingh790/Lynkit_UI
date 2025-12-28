@@ -1,0 +1,216 @@
+<!-- UI - 04 -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trips View</title>
+  <link rel="stylesheet" href="css/view.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="page-header">
+  <h2>Trips</h2>
+  <div class="header-actions">
+    <button class="outline-btn">Hide Charts</button>
+    <button class="outline-btn">Filters (2)</button>
+  </div>
+</div>
+
+<!-- STATUS CARDS -->
+<div class="status-row">
+
+  <!-- Trip Status -->
+  <div class="status-card">
+    <div class="circle">
+      <span>Trip Status</span>
+    </div>
+    <ul class="legend">
+      <li><span class="dot pink"></span> Created (0)</li>
+      <li><span class="dot yellow"></span> Mapped (0)</li>
+      <li><span class="dot green"></span> In Transit (0)</li>
+      <li><span class="dot orange"></span> Reached (0)</li>
+      <li><span class="dot gray"></span> Completed (6)</li>
+    </ul>
+  </div>
+
+  <!-- Lock Status -->
+  <div class="status-card">
+    <div class="circle">
+      <span>Lock Status</span>
+    </div>
+    <ul class="legend">
+      <li><span class="dot red"></span> Tampered (0)</li>
+      <li><span class="dot green"></span> Locked (0)</li>
+      <li><span class="dot orange"></span> Unauthorized Unsealing (0)</li>
+      <li><span class="dot yellow"></span> Authorized Unsealing (0)</li>
+    </ul>
+  </div>
+
+  <!-- Device Status -->
+  <div class="status-card">
+    <div class="circle">
+      <span>Device Status</span>
+    </div>
+    <ul class="legend">
+      <li><span class="dot green"></span> Moving (0)</li>
+      <li><span class="dot yellow"></span> Idle (0)</li>
+      <li><span class="dot gray"></span> Offline (0)</li>
+      <li><span class="dot red"></span> Low Battery (0)</li>
+    </ul>
+  </div>
+
+</div>
+
+<!-- TRIP TABLE -->
+<div class="card">
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Trip ID</th>
+        <th>Vendor</th>
+        <th>Route</th>
+        <th>Device</th>
+        <th>Status</th>
+        <th>Driver</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>LY948161</td>
+        <td>-</td>
+        <td>SHEKOU → MUNDRA</td>
+        <td><span class="device-pill">CMAU377776</span></td>
+        <td class="status-text">Completed</td>
+        <td>-</td>
+        <td><button class="info-btn">i</button></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- MAP + DETAILS -->
+<div class="two-column">
+
+  <!-- MAP -->
+  <div class="card">
+    <h3>Trip Map</h3>
+    <img src="assets/map2.png" class="map-img" />
+  </div>
+
+  <!-- DETAILS -->
+  <div class="card">
+    <h3>Trip Details</h3>
+    <p><b>Trip ID:</b> LY948161</p>
+    <p><b>Container:</b> CMAU377776</p>
+    <p><b>IMO</b> 953295</p>
+    <p><b>MMSI</b> 248633000</p>
+    <p><b>Route:</b> SHEKOU → MUNDRA</p>
+    <p><b>Current ETA</b> 18/10/2025  12:30:00 AM</p>
+    <p><b>Target ETA</b>  17/10/2025  03:01:00 AM</p>
+    <button class="outline-btn">View Summary</button>
+
+    <div class="timeline">
+      <div class="event">
+        <span class="circle-dot"></span>
+        <div>
+          <strong>Source</strong>
+          <p>SHEKOU, China</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <span class="circle-dot"></span>
+        <div>
+          <strong>Destination</strong>
+          <p>MUNDRA, India</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- SUMMARY -->
+<div class="card">
+  <h3>Trip Summary</h3>
+
+  <table class="summary-table">
+    <tr>
+      <th>Vessel</th>
+      <th>Trip ID</th>
+      <th>Container Number</th>
+      <th>Trip Status</th>
+      <th>Remarks</th>
+    </tr>
+    <tr>
+      <td>APL ANTWERP</td>
+      <td>LY948161</td>
+      <td>CMAU377776</td>
+      <td>completed</td>
+      <td>-</td>
+    </tr>
+  </table>
+
+  <!-- SUMMARY + CHARTS -->
+<div class="summary-row">
+
+  <!-- LEFT : SUMMARY TABLE -->
+  <div class="card summary-table">
+    <table>
+      <tr><td>Total Trip Time</td><td>-</td></tr>
+      <tr><td>Total Stoppage Time</td><td>-</td></tr>
+      <tr><td>Total Moving Time</td><td>-</td></tr>
+      <tr><td>Total Distance Covered</td><td>0.00 kms</td></tr>
+      <tr><td>Average Speed</td><td>0.00 kmph</td></tr>
+      <tr><td>Average Moving Speed</td><td>0.00 kmph</td></tr>
+      <tr><td>Average Transit Journey Speed</td><td>0.00 kmph</td></tr>
+      <tr><td>Time Spent in Origin</td><td>2 days 20 hours 51 minutes</td></tr>
+      <tr><td>Time Spent in Transit</td><td>15 days 20 hours 24 minutes</td></tr>
+      <tr><td>Time Spent in Destination</td><td>-</td></tr>
+      <tr><td>Trip Begin Transit Time</td><td>03/10/2025 04:24 AM IST</td></tr>
+    </table>
+  </div>
+
+  <!-- RIGHT : DONUT CHARTS -->
+  <div class="charts-col">
+
+    <!-- Trip Duration -->
+    <div class="card chart-card">
+      <div class="donut orange">
+        <span>Trip Duration</span>
+      </div>
+
+      <ul class="legend">
+        <li><span class="dot blue"></span> In Origin (0)</li>
+        <li><span class="dot orange"></span> In Transit (100.00%)</li>
+        <li><span class="dot green"></span> In Destination (0)</li>
+      </ul>
+    </div>
+
+    <!-- Moving vs Stoppage -->
+    <div class="card chart-card">
+      <div class="donut green">
+        <span>Total Moving vs<br/>Total Stoppage</span>
+      </div>
+
+      <ul class="legend">
+        <li><span class="dot green"></span> Moving Time (100.00%)</li>
+        <li><span class="dot red"></span> Stoppage (0)</li>
+      </ul>
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
